@@ -22,3 +22,4 @@ data/curated/customer_panel_with_label.csv
 output/batch_high_risk_explanation.csv
 output/batch_all_explanation.csv
 '@ | Set-Content -Encoding UTF8 .gitignore
+df_data.parquet
