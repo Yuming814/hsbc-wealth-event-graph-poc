@@ -1,0 +1,17 @@
+﻿feature,feature_cn,feature_value,shap_value,category,prob_delta
+usd_broad_index,美元广义指数,120.0491,0.07190718243268175,Macro,0.017445768482185597
+drawdown_20d,20日窗口回撤(相对近期峰值),-0.0212190293760615,0.03817634252635609,Position_Risk,0.00928901175744512
+vol_10d_weighted,10日加权年化波动率,0.2928303277221963,0.004749835484944809,Position_Risk,0.001158836517618167
+net_ret_5d_weighted,5日净加权收益率(空头反向计入),0.0084939644078331,0.0,Position_Risk,0.0
+net_exposure,净暴露(多空方向),-99350241823.1897,0.0,Position_Risk,0.0
+n_assets_held,持仓资产数(去重),4.0,0.0,Position_Risk,0.0
+has_short_position,是否持有空头,1.0,0.0,Position_Risk,0.0
+market_has_kg_event_today,当日市场KG事件标志,1.0,0.0,KG_Market_Flag,0.0
+customer_has_direct_kg_event,客户持仓直接命中KG事件,0.0,0.0,KG_Customer_Direct,0.0
+customer_kg_event_count,客户5日窗口命中KG事件数,0.0,0.0,KG_Customer_Count,0.0
+treasury_10y,美国10年期国债收益率,3.61,-0.0139767101541734,Macro,-0.0034148303688810167
+yield_curve_10y2y,10Y-2Y期限利差,-0.72,-0.01784157427795977,Macro,-0.004360360240033945
+vix,VIX波动率指数,15.65,-0.04939255594167783,Macro,-0.012098515582116276
+ret_5d_weighted,5日加权收益率,-0.0084939643966682,-0.06886091607751252,Position_Risk,-0.016889388836918484
+treasury_2y,美国2年期国债收益率,4.33,-0.11383590349929133,Macro,-0.027998558821371478
+total_exposure,总暴露(绝对值),99350241864.8103,-0.1357464232419599,Position_Risk,-0.033429096569251304

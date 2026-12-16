@@ -1,0 +1,24 @@
+@'
+# Python / 虚拟环境
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 缓存与运行时产物
+output/cache/
+output/logs/
+output/*.parquet
+output/*.pkl
+
+# 大体积原始/中间数据（如需完整复现，改用 Git LFS 或 README 说明生成方式）
+data/raw/daily_holdings.csv
+data/raw/customer_date_label.csv
+data/curated/customer_panel.csv
+data/curated/customer_panel_with_label.csv
+
+# 可选：批量解释结果可能较大
+output/batch_high_risk_explanation.csv
+output/batch_all_explanation.csv
+'@ | Set-Content -Encoding UTF8 .gitignore

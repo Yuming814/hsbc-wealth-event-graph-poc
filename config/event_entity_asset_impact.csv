@@ -1,0 +1,34 @@
+﻿event_entity,entity_type,target_asset_class,impact_direction,impact_channel,confidence,rationale
+VIX,index,Equity,negative,risk_aversion,high,VIX飙升伴随权益承压
+VIX,index,Bond,positive,flight_to_safety,medium,避险资金流向债券
+S&P 500,index,Equity,positive,risk_appetite,high,股指上涨反映风险偏好改善
+2Y Treasury yield,index,Bond,negative,discount_rate,high,短端收益率上行压低债券价格
+2Y Treasury yield,index,Equity,negative,discount_rate,medium,短端上行抬高贴现率
+10Y Treasury yield,index,Bond,negative,discount_rate,high,长端收益率上行压低债券价格
+10Y Treasury yield,index,Equity,negative,discount_rate,medium,长端上行压制高估值权益
+10Y-2Y spread,index,Bond,ambiguous,yield_curve_shape,medium,利差走阔对债券价格方向不唯一
+10Y-2Y spread,index,Equity,ambiguous,yield_curve_shape,medium,走阔既可能反映增长预期也可能反映通胀担忧
+US Treasury yield curve,index,Bond,ambiguous,yield_curve_shape,medium,曲线形态变化对债券影响取决于位置
+short-term Treasury yields,index,Bond,negative,discount_rate,high,短端收益率上行压低短久期债券价格
+policy rate expectations,market_concept,Equity,negative,discount_rate,medium,加息预期升温压制权益估值
+policy rate expectations,market_concept,Bond,negative,discount_rate,medium,加息预期升温压低债券价格
+market panic sentiment,market_concept,Equity,negative,risk_aversion,high,恐慌情绪伴随权益抛售
+market panic sentiment,market_concept,Bond,positive,flight_to_safety,medium,恐慌情绪推动避险资金流向债券
+risk-off sentiment,market_concept,Equity,negative,risk_aversion,high,避险情绪压制风险资产
+risk-off sentiment,market_concept,Bond,positive,flight_to_safety,medium,避险情绪利好债券
+long-term interest rates,market_concept,Bond,negative,discount_rate,high,长端利率上行压低长久期债券价格
+long-term interest rates,market_concept,Equity,negative,discount_rate,medium,长端利率上行压制权益估值
+long-end interest rate shock,market_concept,Bond,negative,discount_rate,high,长端利率冲击压低债券价格
+long-end interest rate shock,market_concept,Equity,negative,discount_rate,medium,长端利率冲击压制权益
+yield curve shape,market_concept,Bond,ambiguous,yield_curve_shape,medium,形态变化方向不唯一
+long-end yields,market_concept,Bond,negative,discount_rate,high,长端收益率上行压低债券价格
+long-end yields,market_concept,Equity,negative,discount_rate,medium,长端收益率上行压制权益
+Treasury bonds,financial_entity,Bond,positive,price_level,high,债券本身即固收资产
+long-dated Treasury bonds,financial_entity,Bond,positive,price_level,high,长久期国债属于固收
+Treasury bond prices,financial_entity,Bond,positive,price_level,high,债券价格即固收资产价格
+bond prices,financial_entity,Bond,positive,price_level,medium,债券价格即固收资产价格
+long-dated Treasury bond prices,financial_entity,Bond,positive,price_level,high,长久期国债价格
+US equities,financial_entity,Equity,positive,price_level,high,权益资产本身
+risk assets,financial_entity,Equity,positive,risk_appetite,medium,风险资产与权益同向
+Federal Reserve,institution,Bond,ambiguous,policy_rate,medium,美联储行为通过政策利率传导
+Federal Reserve,institution,Equity,ambiguous,policy_rate,medium,美联储行为通过政策利率传导

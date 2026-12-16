@@ -1,0 +1,417 @@
+﻿cluster_id,event_date,span_days,size,representative_findkg_id,rep_subject,rep_relation,rep_object,member_findkg_ids
+C0002,2018-02-02,0,2,findkg_3,US Treasury yield curve,CHANGE_SHAPE,10Y-2Y spread,findkg_2|findkg_3
+C0001,2018-02-06,7,8,findkg_8,VIX,SURGE,market panic sentiment,findkg_0|findkg_1|findkg_4|findkg_5|findkg_6|findkg_7|findkg_8|findkg_9
+C0003,2018-02-09,2,6,findkg_14,VIX,SURGE,market panic sentiment,findkg_10|findkg_11|findkg_12|findkg_13|findkg_14|findkg_15
+C0004,2018-03-23,0,2,findkg_16,VIX,SURGE,market panic sentiment,findkg_16|findkg_17
+C0005,2018-05-29,0,1,findkg_18,10Y Treasury yield,FALL,__NUMERIC__,findkg_18
+C0006,2018-05-29,0,1,findkg_19,long-dated Treasury bonds,OTHER,a long-end price shock,findkg_19
+C0007,2018-05-29,0,1,findkg_20,2Y Treasury yield,FALL,policy rate expectations,findkg_20
+C0008,2018-05-29,0,1,findkg_21,shorter-dated Treasury yields,REFLECT,lower expected policy rates,findkg_21
+C0009,2018-06-27,2,4,findkg_25,market panic sentiment,PRESSURE_ON,US equities,findkg_22|findkg_23|findkg_24|findkg_25
+C0010,2018-08-15,2,4,findkg_29,VIX,REFLECT,heightened risk aversion,findkg_26|findkg_27|findkg_28|findkg_29
+C0011,2018-10-10,7,12,findkg_34,VIX,SURGE,market panic sentiment,findkg_30|findkg_31|findkg_32|findkg_33|findkg_34|findkg_35|findkg_36|findkg_37|findkg_38|findkg_39|findkg_40|findkg_41
+C0012,2018-10-24,0,2,findkg_42,VIX,SURGE,market panic sentiment,findkg_42|findkg_43
+C0013,2018-12-10,0,2,findkg_44,VIX,SURGE,market panic sentiment,findkg_44|findkg_45
+C0014,2018-12-21,5,8,findkg_49,VIX,INTENSIFY,risk aversion,findkg_46|findkg_47|findkg_48|findkg_49|findkg_50|findkg_51|findkg_52|findkg_53
+C0015,2019-01-03,0,2,findkg_55,long-dated Treasury bond prices,RISE,10Y Treasury yield,findkg_54|findkg_55
+C0016,2019-03-26,0,2,findkg_56,2Y Treasury yield,FALL,policy rate expectations,findkg_56|findkg_57
+C0017,2019-05-09,2,6,findkg_62,VIX,RISE,market panic sentiment,findkg_58|findkg_59|findkg_60|findkg_61|findkg_62|findkg_63
+C0018,2019-05-13,0,2,findkg_64,VIX,REFLECT,market panic sentiment,findkg_64|findkg_65
+C0019,2019-05-31,5,6,findkg_67,policy rate expectations,DRIVE,2Y Treasury yield,findkg_66|findkg_67|findkg_70|findkg_71|findkg_72|findkg_73
+C0020,2019-06-03,0,1,findkg_68,10Y Treasury yield,FALL,__NUMERIC__,findkg_68
+C0021,2019-06-03,0,1,findkg_69,long-dated Treasury bonds,OTHER,long-end yields,findkg_69
+C0022,2019-07-31,6,10,findkg_74,VIX,RISE,market panic sentiment,findkg_74|findkg_75|findkg_76|findkg_77|findkg_78|findkg_79|findkg_82|findkg_83|findkg_90|findkg_91
+C0023,2019-08-02,5,5,findkg_81,long-dated Treasury bond prices,RISE,10Y Treasury yield,findkg_80|findkg_81|findkg_86|findkg_88|findkg_94
+C0024,2019-08-05,2,6,findkg_85,policy rate expectations,DRIVE,2Y Treasury yield,findkg_84|findkg_85|findkg_92|findkg_93|findkg_96|findkg_97
+C0025,2019-08-07,2,3,findkg_95,long-dated Treasury bonds,OTHER,bond prices,findkg_87|findkg_89|findkg_95
+C0027,2019-09-11,1,2,findkg_101,long-dated Treasury bonds,FALL,long-end yields,findkg_101|findkg_105
+C0028,2019-09-11,2,4,findkg_102,2Y Treasury yield,RISE,__NUMERIC__,findkg_102|findkg_103|findkg_108|findkg_109
+C0026,2019-09-13,6,8,findkg_107,bond prices,OTHER,long-term interest rates,findkg_98|findkg_99|findkg_100|findkg_104|findkg_106|findkg_107|findkg_110|findkg_111
+C0029,2019-10-04,1,4,findkg_115,policy rate expectations,DRIVE,2Y Treasury yield,findkg_112|findkg_113|findkg_114|findkg_115
+C0030,2019-10-15,0,1,findkg_116,10Y Treasury yield,OTHER,bond prices,findkg_116
+C0031,2019-10-15,0,1,findkg_117,long-dated Treasury bonds,OTHER,long-term interest rates,findkg_117
+C0032,2019-11-08,0,1,findkg_118,10Y Treasury yield,RISE,long-dated US bond prices,findkg_118
+C0033,2019-11-08,0,1,findkg_119,long-end interest rate shock,DRIVE,US Treasury bond price volatility,findkg_119
+C0034,2019-12-03,0,2,findkg_120,VIX,SURGE,market panic sentiment,findkg_120|findkg_121
+C0037,2020-01-27,0,1,findkg_125,long-dated Treasury bonds,FALL,US Treasury bond market,findkg_125
+C0035,2020-01-27,0,2,findkg_123,VIX,INTENSIFY,investor fear,findkg_122|findkg_123
+C0036,2020-01-27,0,1,findkg_124,10Y Treasury yield,FALL,long-end interest rate shock,findkg_124
+C0039,2020-02-25,7,12,findkg_129,policy rate expectations,OTHER,2Y Treasury yield,findkg_128|findkg_129|findkg_138|findkg_139|findkg_140|findkg_141|findkg_146|findkg_147|findkg_156|findkg_157|findkg_160|findkg_161
+C0040,2020-02-26,7,8,findkg_137,Treasury bonds,SURGE,10Y Treasury yield,findkg_130|findkg_136|findkg_137|findkg_144|findkg_152|findkg_158|findkg_159|findkg_166
+C0042,2020-02-27,0,1,findkg_145,falling long-term Treasury yields,OTHER,Treasury bond prices,findkg_145
+C0041,2020-02-28,3,2,findkg_153,long-dated Treasury bonds,SURGE,safe-haven demand,findkg_131|findkg_153
+C0043,2020-02-28,0,1,findkg_150,10Y-2Y spread,OTHER,__NUMERIC__,findkg_150
+C0044,2020-02-28,0,1,findkg_151,US Treasury yield curve,OTHER,shape change,findkg_151
+C0038,2020-03-02,7,12,findkg_154,VIX,SURGE,market panic sentiment,findkg_126|findkg_127|findkg_132|findkg_133|findkg_134|findkg_135|findkg_142|findkg_143|findkg_148|findkg_149|findkg_154|findkg_155
+C0045,2020-03-03,0,2,findkg_162,VIX,SURGE,market panic sentiment,findkg_162|findkg_163
+C0046,2020-03-03,1,2,findkg_164,10Y-2Y spread,WIDEN,__NUMERIC__,findkg_164|findkg_170
+C0051,2020-03-04,0,1,findkg_173,long-dated Treasury bonds,OTHER,price shock,findkg_173
+C0047,2020-03-04,1,2,findkg_171,US Treasury yield curve,CHANGE_SHAPE,yield curve reshaping,findkg_165|findkg_171
+C0052,2020-03-05,0,1,findkg_175,Treasury bonds,EASE,10-year Treasury yields fell 38 basis points,findkg_175
+C0049,2020-03-06,6,10,findkg_180,2Y Treasury yield,FALL,Federal Reserve rate cut expectations,findkg_168|findkg_169|findkg_176|findkg_177|findkg_180|findkg_181|findkg_186|findkg_187|findkg_190|findkg_191
+C0048,2020-03-09,6,3,findkg_185,long-dated Treasury bond prices,FALL,10-year US Treasury yields,findkg_167|findkg_179|findkg_185
+C0050,2020-03-09,7,6,findkg_184,10Y Treasury yield,FALL,long-end Treasury market,findkg_172|findkg_174|findkg_178|findkg_184|findkg_188|findkg_194
+C0053,2020-03-09,7,8,findkg_183,market panic sentiment,DRIVE,VIX,findkg_182|findkg_183|findkg_192|findkg_193|findkg_198|findkg_199|findkg_200|findkg_201
+C0054,2020-03-10,0,1,findkg_189,long-dated Treasury bonds,SURGE,long-term yield decline,findkg_189
+C0055,2020-03-11,0,1,findkg_195,Treasury bond prices,OTHER,declining 10-year Treasury yields,findkg_195
+C0056,2020-03-13,0,2,findkg_197,US Treasury yield curve,CHANGE_SHAPE,10Y-2Y spread,findkg_196|findkg_197
+C0060,2020-03-17,0,1,findkg_207,long-term Treasury yields,OTHER,Treasury bond prices,findkg_207
+C0057,2020-03-17,1,4,findkg_202,VIX,SURGE,market panic sentiment,findkg_202|findkg_203|findkg_210|findkg_211
+C0058,2020-03-18,2,6,findkg_213,US Treasury yield curve,OTHER,10Y-2Y spread,findkg_204|findkg_205|findkg_212|findkg_213|findkg_216|findkg_217
+C0059,2020-03-19,2,5,findkg_214,10Y Treasury yield,DRIVE,long-dated Treasury bonds,findkg_206|findkg_208|findkg_209|findkg_214|findkg_215
+C0061,2020-03-25,0,2,findkg_218,2Y Treasury yield,REFLECT,policy rate expectations,findkg_218|findkg_219
+C0062,2020-03-25,2,3,findkg_220,10Y Treasury yield,FALL,__NUMERIC__,findkg_220|findkg_222|findkg_226
+C0063,2020-03-25,1,2,findkg_221,long-dated Treasury bonds,SURGE,long-end yields,findkg_221|findkg_223
+C0064,2020-03-26,0,1,findkg_224,10Y-2Y spread,NARROW,__NUMERIC__,findkg_224
+C0065,2020-03-26,0,1,findkg_225,US Treasury yield curve,NARROW,10Y-2Y term spread contraction,findkg_225
+C0066,2020-03-27,0,1,findkg_227,long-dated Treasury bond prices,RISE,declining Treasury yields,findkg_227
+C0067,2020-04-01,0,1,findkg_228,10Y Treasury yield,FALL,__NUMERIC__,findkg_228
+C0068,2020-04-01,0,1,findkg_229,long-dated Treasury bonds,OTHER,bond prices,findkg_229
+C0069,2020-04-01,0,1,findkg_230,10Y-2Y spread,NARROW,__NUMERIC__,findkg_230
+C0070,2020-04-01,0,1,findkg_231,US Treasury yield curve,NARROW,falling 10Y-2Y term spread,findkg_231
+C0072,2020-04-21,0,1,findkg_233,US Treasury yield curve,NARROW,decline in 10Y-2Y term spread,findkg_233
+C0071,2020-04-21,0,1,findkg_232,10Y-2Y spread,NARROW,__NUMERIC__,findkg_232
+C0074,2020-06-05,3,2,findkg_236,10Y Treasury yield,RISE,bond prices,findkg_236|findkg_238
+C0075,2020-06-05,0,1,findkg_237,long-end yields,DRIVE,Treasury bonds,findkg_237
+C0073,2020-06-05,0,2,findkg_234,10Y-2Y spread,WIDEN,US Treasury yield curve,findkg_234|findkg_235
+C0076,2020-06-08,0,1,findkg_239,long-end interest rate shock,DRIVE,Treasury bond prices,findkg_239
+C0077,2020-06-12,1,4,findkg_246,10Y-2Y spread,NARROW,US Treasury yield curve,findkg_240|findkg_241|findkg_246|findkg_247
+C0079,2020-06-12,0,1,findkg_244,10Y Treasury yield,FALL,__NUMERIC__,findkg_244
+C0080,2020-06-12,0,1,findkg_245,long-dated Treasury bond prices,EASE,long-end yields fell,findkg_245
+C0078,2020-06-15,4,6,findkg_250,VIX,SURGE,market panic sentiment,findkg_242|findkg_243|findkg_248|findkg_249|findkg_250|findkg_251
+C0081,2020-09-04,1,4,findkg_254,VIX,SURGE,market panic sentiment,findkg_252|findkg_253|findkg_254|findkg_255
+C0082,2020-10-29,2,6,findkg_258,VIX,SURGE,market panic sentiment,findkg_256|findkg_257|findkg_258|findkg_259|findkg_260|findkg_261
+C0083,2020-11-11,0,1,findkg_262,10Y-2Y spread,OTHER,yield curve shape,findkg_262
+C0084,2020-11-11,0,1,findkg_263,US Treasury yield curve,CHANGE_SHAPE,term spread movement,findkg_263
+C0086,2021-01-11,0,2,findkg_266,10Y Treasury yield,RISE,long-term interest rates,findkg_266|findkg_267
+C0085,2021-01-12,4,6,findkg_271,US Treasury yield curve,CHANGE_SHAPE,10Y-2Y spread,findkg_264|findkg_265|findkg_268|findkg_269|findkg_270|findkg_271
+C0087,2021-01-29,5,8,findkg_277,market panic sentiment,DRIVE,VIX,findkg_272|findkg_273|findkg_274|findkg_275|findkg_276|findkg_277|findkg_278|findkg_279
+C0088,2021-02-22,3,3,findkg_281,long-term Treasury yields,RISE,10Y-2Y spread,findkg_280|findkg_281|findkg_284
+C0089,2021-02-25,0,1,findkg_282,10Y Treasury yield,SURGE,bond prices,findkg_282
+C0090,2021-02-25,0,2,findkg_283,long-end yields,DRIVE,Treasury bonds,findkg_283|findkg_285
+C0091,2021-05-12,0,2,findkg_286,VIX,SURGE,market panic sentiment,findkg_286|findkg_287
+C0092,2021-06-10,0,2,findkg_289,US Treasury yield curve,NARROW,10Y-2Y spread,findkg_288|findkg_289
+C0093,2021-06-18,0,2,findkg_290,VIX,SURGE,market panic sentiment,findkg_290|findkg_291
+C0094,2021-07-19,0,1,findkg_292,10Y-2Y spread,EASE,__NUMERIC__,findkg_292
+C0095,2021-07-19,0,1,findkg_293,US Treasury yield curve,NARROW,10Y-2Y spread decline,findkg_293
+C0096,2021-08-19,1,4,findkg_296,VIX,SURGE,market panic sentiment,findkg_294|findkg_295|findkg_296|findkg_297
+C0097,2021-09-20,0,2,findkg_298,VIX,SURGE,market panic sentiment,findkg_298|findkg_299
+C0098,2021-09-28,1,2,findkg_300,10Y Treasury yield,RISE,__NUMERIC__,findkg_300|findkg_304
+C0099,2021-09-28,0,1,findkg_301,long-end yields,OTHER,Treasury bond prices,findkg_301
+C0101,2021-09-29,0,1,findkg_303,US Treasury yield curve,OTHER,market curve expectations,findkg_303
+C0100,2021-09-29,0,1,findkg_302,10Y-2Y spread,OTHER,yield curve steepness,findkg_302
+C0102,2021-09-29,0,1,findkg_305,long-dated Treasury bonds,OTHER,bond prices,findkg_305
+C0103,2021-10-27,1,4,findkg_306,10Y-2Y spread,NARROW,US Treasury yield curve,findkg_306|findkg_307|findkg_308|findkg_309
+C0104,2021-11-26,0,2,findkg_310,VIX,SURGE,market panic sentiment,findkg_310|findkg_311
+C0106,2021-12-01,1,2,findkg_318,10Y Treasury yield,FALL,long-end bond market,findkg_314|findkg_318
+C0107,2021-12-01,1,2,findkg_319,long-dated Treasury bonds,SURGE,10-year Treasury yield dropped 21 basis points,findkg_315|findkg_319
+C0108,2021-12-01,2,6,findkg_320,VIX,SURGE,market panic sentiment,findkg_316|findkg_317|findkg_320|findkg_321|findkg_324|findkg_325
+C0105,2021-12-02,6,8,findkg_322,10Y-2Y spread,NARROW,US Treasury yield curve,findkg_312|findkg_313|findkg_322|findkg_323|findkg_326|findkg_327|findkg_328|findkg_329
+C0109,2022-01-06,1,3,findkg_331,long-dated Treasury bonds,PLUNGE,10Y Treasury yield,findkg_330|findkg_331|findkg_332
+C0110,2022-01-07,0,1,findkg_333,long-dated Treasury bond prices,OTHER,rising Treasury yields,findkg_333
+C0111,2022-01-21,7,10,findkg_337,market panic sentiment,OTHER,risk assets,findkg_334|findkg_335|findkg_336|findkg_337|findkg_338|findkg_339|findkg_340|findkg_341|findkg_342|findkg_343
+C0112,2022-01-31,0,1,findkg_344,10Y-2Y spread,NARROW,__NUMERIC__,findkg_344
+C0113,2022-01-31,0,1,findkg_345,US Treasury yield curve,NARROW,10Y-2Y term spread fell 15 basis points,findkg_345
+C0115,2022-02-10,0,1,findkg_348,10Y Treasury yield,RISE,__NUMERIC__,findkg_348
+C0116,2022-02-10,0,1,findkg_349,long-dated Treasury bonds,OTHER,a sharp price shock,findkg_349
+C0114,2022-02-10,1,4,findkg_350,2Y Treasury yield,SURGE,policy rate expectations,findkg_346|findkg_347|findkg_350|findkg_351
+C0117,2022-02-14,4,6,findkg_358,10Y-2Y spread,NARROW,US Treasury yield curve,findkg_352|findkg_353|findkg_354|findkg_355|findkg_358|findkg_359
+C0118,2022-02-14,1,4,findkg_356,2Y Treasury yield,RISE,policy rate expectations,findkg_356|findkg_357|findkg_360|findkg_361
+C0120,2022-03-01,0,1,findkg_363,Treasury bonds,FALL,bond prices,findkg_363
+C0121,2022-03-01,0,2,findkg_365,policy rate expectations,OTHER,2Y Treasury yield,findkg_364|findkg_365
+C0119,2022-03-04,3,3,findkg_367,long-term interest rates,DRIVE,Treasury bond prices,findkg_362|findkg_366|findkg_367
+C0122,2022-03-04,4,6,findkg_368,10Y-2Y spread,NARROW,US Treasury yield curve,findkg_368|findkg_369|findkg_370|findkg_371|findkg_374|findkg_375
+C0123,2022-03-08,7,8,findkg_372,2Y Treasury yield,RISE,policy rate expectations,findkg_372|findkg_373|findkg_378|findkg_379|findkg_380|findkg_381|findkg_386|findkg_387
+C0125,2022-03-11,0,1,findkg_377,long-end interest rate shock,DRIVE,US Treasury bond selloff,findkg_377
+C0124,2022-03-15,6,9,findkg_384,10Y Treasury yield,RISE,long-dated Treasury bond prices,findkg_376|findkg_382|findkg_383|findkg_384|findkg_385|findkg_390|findkg_391|findkg_392|findkg_393
+C0126,2022-03-17,6,10,findkg_394,2Y Treasury yield,OTHER,__NUMERIC__,findkg_388|findkg_389|findkg_394|findkg_395|findkg_396|findkg_397|findkg_398|findkg_399|findkg_400|findkg_401
+C0127,2022-03-22,3,3,findkg_402,10Y Treasury yield,EASE,__NUMERIC__,findkg_402|findkg_403|findkg_404
+C0129,2022-03-25,3,4,findkg_407,policy rate expectations,DRIVE,2Y Treasury yield,findkg_406|findkg_407|findkg_408|findkg_409
+C0128,2022-03-25,0,1,findkg_405,Treasury bonds,OTHER,long-end yields,findkg_405
+C0130,2022-03-30,2,6,findkg_411,US Treasury yield curve,NARROW,10Y-2Y spread,findkg_410|findkg_411|findkg_412|findkg_413|findkg_414|findkg_415
+C0132,2022-04-06,1,2,findkg_417,long-dated Treasury bonds,OTHER,long-end yields,findkg_417|findkg_419
+C0131,2022-04-07,5,4,findkg_418,10Y Treasury yield,SURGE,bond prices,findkg_416|findkg_418|findkg_424|findkg_430
+C0133,2022-04-11,7,12,findkg_427,US Treasury yield curve,OTHER,10Y-2Y spread,findkg_420|findkg_421|findkg_422|findkg_423|findkg_426|findkg_427|findkg_432|findkg_433|findkg_434|findkg_435|findkg_436|findkg_437
+C0134,2022-04-11,3,2,findkg_431,long-term interest rates,OTHER,Treasury bond prices,findkg_425|findkg_431
+C0135,2022-04-11,0,2,findkg_428,VIX,REFLECT,market panic sentiment,findkg_428|findkg_429
+C0136,2022-04-15,0,2,findkg_439,US Treasury yield curve,CHANGE_SHAPE,10Y-2Y spread,findkg_438|findkg_439
+C0137,2022-04-19,0,2,findkg_440,10Y Treasury yield,OTHER,long-end interest rate shock,findkg_440|findkg_441
+C0139,2022-04-20,0,1,findkg_445,Federal Reserve,OTHER,rate hike expectations,findkg_445
+C0138,2022-04-21,3,7,findkg_447,policy rate expectations,DRIVE,2Y Treasury yield,findkg_442|findkg_443|findkg_444|findkg_446|findkg_447|findkg_448|findkg_449
+C0140,2022-04-22,3,4,findkg_451,US Treasury yield curve,NARROW,10Y-2Y spread,findkg_450|findkg_451|findkg_452|findkg_453
+C0141,2022-04-28,2,6,findkg_458,VIX,SURGE,market panic sentiment,findkg_454|findkg_455|findkg_456|findkg_457|findkg_458|findkg_459
+C0142,2022-05-03,0,2,findkg_461,policy rate expectations,DRIVE,2Y Treasury yield,findkg_460|findkg_461
+C0143,2022-05-06,0,1,findkg_462,10Y Treasury yield,RISE,__NUMERIC__,findkg_462
+C0144,2022-05-06,0,1,findkg_463,long-dated Treasury bonds,OTHER,long-end yields,findkg_463
+C0145,2022-05-09,4,6,findkg_466,10Y-2Y spread,WIDEN,US Treasury yield curve,findkg_464|findkg_465|findkg_466|findkg_467|findkg_468|findkg_469
+C0146,2022-05-12,0,1,findkg_470,10Y Treasury yield,FALL,long-term interest rates,findkg_470
+C0147,2022-05-12,0,1,findkg_471,long-duration US Treasury bond prices,RISE,long-end yields,findkg_471
+C0148,2022-05-24,1,4,findkg_473,policy rate expectations,PRESSURE_ON,2Y Treasury yield,findkg_472|findkg_473|findkg_476|findkg_477
+C0149,2022-05-24,0,2,findkg_475,long-dated Treasury bond prices,RISE,10Y Treasury yield,findkg_474|findkg_475
+C0150,2022-06-03,3,3,findkg_478,10Y Treasury yield,RISE,long-dated Treasury bond prices,findkg_478|findkg_479|findkg_480
+C0151,2022-06-06,0,1,findkg_481,long-end yields,OTHER,Treasury bond prices,findkg_481
+C0153,2022-06-10,4,6,findkg_487,US Treasury yield curve,CHANGE_SHAPE,10Y-2Y spread,findkg_486|findkg_487|findkg_490|findkg_491|findkg_500|findkg_501
+C0155,2022-06-13,3,5,findkg_493,bond prices,OTHER,long-term interest rates,findkg_492|findkg_493|findkg_496|findkg_506|findkg_510
+C0152,2022-06-13,7,8,findkg_494,2Y Treasury yield,EASE,__NUMERIC__,findkg_482|findkg_483|findkg_484|findkg_485|findkg_494|findkg_495|findkg_498|findkg_499
+C0154,2022-06-14,1,4,findkg_502,VIX,SURGE,market panic sentiment,findkg_488|findkg_489|findkg_502|findkg_503
+C0156,2022-06-16,2,3,findkg_511,long-dated Treasury bonds,OTHER,long-end yields,findkg_497|findkg_507|findkg_511
+C0157,2022-06-16,1,4,findkg_508,2Y Treasury yield,OTHER,__NUMERIC__,findkg_504|findkg_505|findkg_508|findkg_509
+C0158,2022-06-21,1,4,findkg_514,2Y Treasury yield,FALL,policy rate expectations,findkg_512|findkg_513|findkg_514|findkg_515
+C0161,2022-07-01,0,1,findkg_519,long-dated Treasury bond prices,RISE,falling long-term interest rates,findkg_519
+C0159,2022-07-04,7,8,findkg_523,policy rate expectations,PRESSURE_ON,2Y Treasury yield,findkg_516|findkg_517|findkg_522|findkg_523|findkg_526|findkg_527|findkg_528|findkg_529
+C0162,2022-07-04,0,1,findkg_521,Treasury bonds,RISE,falling long-end interest rates,findkg_521
+C0160,2022-07-08,7,5,findkg_530,10Y Treasury yield,RISE,long-dated Treasury bond prices,findkg_518|findkg_520|findkg_524|findkg_525|findkg_530
+C0163,2022-07-08,0,1,findkg_531,long-term interest rates,PRESSURE_ON,Treasury bond prices,findkg_531
+C0164,2022-07-13,2,6,findkg_532,10Y-2Y spread,NARROW,US Treasury yield curve,findkg_532|findkg_533|findkg_534|findkg_535|findkg_536|findkg_537
+C0165,2022-07-19,0,2,findkg_538,2Y Treasury yield,OTHER,policy rate expectations,findkg_538|findkg_539
+C0166,2022-07-19,0,2,findkg_541,US Treasury yield curve,NARROW,10Y-2Y spread,findkg_540|findkg_541
+C0169,2022-07-27,1,2,findkg_547,long-dated Treasury bonds,SURGE,long-end yields,findkg_547|findkg_549
+C0167,2022-07-27,2,6,findkg_544,2Y Treasury yield,FALL,policy rate expectations,findkg_542|findkg_543|findkg_544|findkg_545|findkg_550|findkg_551
+C0168,2022-07-28,1,2,findkg_548,10Y Treasury yield,FALL,long-end interest rate shock,findkg_546|findkg_548
+C0170,2022-08-01,0,1,findkg_552,10Y Treasury yield,FALL,long-dated Treasury bonds,findkg_552
+C0171,2022-08-01,0,1,findkg_553,long-term interest rates,FALL,US Treasury bond price rally,findkg_553
+C0172,2022-08-03,2,5,findkg_554,10Y-2Y spread,NARROW,US Treasury yield curve,findkg_554|findkg_555|findkg_556|findkg_557|findkg_558
+C0173,2022-08-05,0,1,findkg_559,yield curve flattening,INTENSIFY,recession expectations,findkg_559
+C0174,2022-08-09,6,8,findkg_565,policy rate expectations,DRIVE,2Y Treasury yield,findkg_560|findkg_561|findkg_562|findkg_563|findkg_564|findkg_565|findkg_568|findkg_569
+C0175,2022-08-09,0,2,findkg_566,10Y-2Y spread,NARROW,US Treasury yield curve,findkg_566|findkg_567
+C0177,2022-08-22,0,1,findkg_571,Treasury bond prices,OTHER,long-end yields,findkg_571
+C0176,2022-08-23,2,3,findkg_573,long-dated Treasury bonds,OTHER,10Y Treasury yield,findkg_570|findkg_573|findkg_574
+C0178,2022-08-23,0,1,findkg_572,23-basis-point rise in the 10-year US Treasury yield,DRIVE,long-end bond price shock,findkg_572
+C0179,2022-08-24,0,1,findkg_575,long-end Treasury rates,DRIVE,Treasury bonds,findkg_575
+C0181,2022-09-01,0,1,findkg_577,long-dated Treasury bonds,OTHER,long-term interest rates,findkg_577
+C0180,2022-09-01,0,1,findkg_576,10Y Treasury yield,OTHER,__NUMERIC__,findkg_576
+C0182,2022-09-06,0,1,findkg_578,10Y-2Y spread,WIDEN,__NUMERIC__,findkg_578
+C0183,2022-09-06,0,1,findkg_579,US Treasury yield curve,OTHER,10Y-2Y term spread move,findkg_579
+C0184,2022-09-06,0,1,findkg_580,10Y Treasury yield,RISE,long-term interest rates,findkg_580
+C0185,2022-09-06,0,1,findkg_581,long-dated Treasury bond prices,FALL,rising long-end Treasury yields,findkg_581
+C0186,2022-09-15,6,10,findkg_590,10Y-2Y spread,FALL,US Treasury yield curve,findkg_582|findkg_583|findkg_586|findkg_587|findkg_590|findkg_591|findkg_594|findkg_595|findkg_600|findkg_601
+C0187,2022-09-16,7,12,findkg_597,policy rate expectations,DRIVE,2Y Treasury yield,findkg_584|findkg_585|findkg_588|findkg_589|findkg_592|findkg_593|findkg_596|findkg_597|findkg_598|findkg_599|findkg_602|findkg_603
+C0188,2022-09-22,6,10,findkg_606,2Y Treasury yield,OTHER,__NUMERIC__,findkg_604|findkg_605|findkg_606|findkg_607|findkg_610|findkg_611|findkg_614|findkg_615|findkg_618|findkg_619
+C0189,2022-09-23,6,7,findkg_612,10Y Treasury yield,RISE,long-dated Treasury bond prices,findkg_608|findkg_609|findkg_612|findkg_616|findkg_620|findkg_622|findkg_623
+C0190,2022-09-23,3,2,findkg_613,long-end yields,OTHER,long-dated Treasury bonds,findkg_613|findkg_617
+C0191,2022-09-27,0,1,findkg_621,Treasury bond prices,OTHER,surging long-term Treasury yields,findkg_621
+C0192,2022-09-28,0,2,findkg_625,US Treasury yield curve,CHANGE_SHAPE,10Y-2Y spread,findkg_624|findkg_625
+C0194,2022-10-04,0,2,findkg_629,policy rate expectations,PRESSURE_ON,2Y Treasury yield,findkg_628|findkg_629
+C0193,2022-10-04,1,4,findkg_631,long-dated Treasury bond prices,RISE,10Y Treasury yield,findkg_626|findkg_627|findkg_630|findkg_631
+C0195,2022-10-10,1,4,findkg_633,rising long-term Treasury yields,OTHER,long-dated Treasury bond prices,findkg_632|findkg_633|findkg_636|findkg_637
+C0196,2022-10-13,2,4,findkg_639,policy rate expectations,DRIVE,2Y Treasury yield,findkg_634|findkg_635|findkg_638|findkg_639
+C0197,2022-10-19,0,2,findkg_640,2Y Treasury yield,RISE,27 basis point movement,findkg_640|findkg_641
+C0198,2022-10-21,5,7,findkg_648,10Y Treasury yield,PRESSURE_ON,long-dated Treasury bond prices,findkg_642|findkg_643|findkg_644|findkg_645|findkg_648|findkg_649|findkg_652
+C0199,2022-10-21,3,4,findkg_647,US Treasury yield curve,CHANGE_SHAPE,10Y-2Y spread,findkg_646|findkg_647|findkg_650|findkg_651
+C0200,2022-10-24,0,1,findkg_653,long-end Treasury rates,DRIVE,bond prices,findkg_653
+C0201,2022-10-27,0,1,findkg_654,10Y Treasury yield,FALL,long-end Treasury bond rally,findkg_654
+C0202,2022-10-27,0,1,findkg_655,long-dated Treasury bonds,RISE,falling long-term interest rates,findkg_655
+C0203,2022-10-27,0,2,findkg_656,2Y Treasury yield,OTHER,policy rate expectations,findkg_656|findkg_657
+C0204,2022-11-02,3,5,findkg_662,10Y-2Y spread,NARROW,US Treasury yield curve,findkg_658|findkg_659|findkg_662|findkg_664|findkg_665
+C0206,2022-11-02,0,1,findkg_663,US yield curve,NARROW,Treasury market,findkg_663
+C0205,2022-11-07,5,6,findkg_668,2Y Treasury yield,OTHER,policy rate expectations,findkg_660|findkg_661|findkg_666|findkg_667|findkg_668|findkg_669
+C0208,2022-11-10,0,1,findkg_671,long-end interest rate shock,OTHER,Treasury bond prices,findkg_671
+C0207,2022-11-10,6,6,findkg_670,10Y Treasury yield,FALL,long-dated Treasury bond prices,findkg_670|findkg_676|findkg_680|findkg_681|findkg_684|findkg_686
+C0210,2022-11-11,0,1,findkg_677,Treasury bonds,SURGE,bond prices,findkg_677
+C0209,2022-11-14,6,10,findkg_678,2Y Treasury yield,FALL,policy rate expectations,findkg_672|findkg_673|findkg_674|findkg_675|findkg_678|findkg_679|findkg_682|findkg_683|findkg_688|findkg_689
+C0211,2022-11-15,0,1,findkg_685,long-end yield decline,OTHER,Treasury bond prices,findkg_685
+C0212,2022-11-16,0,1,findkg_687,Treasury bonds,SURGE,bond prices,findkg_687
+C0213,2022-11-18,2,2,findkg_692,10Y-2Y spread,NARROW,yield curve shape,findkg_690|findkg_692
+C0214,2022-11-18,2,2,findkg_693,US Treasury yield curve,NARROW,10-year and 2-year maturity spread,findkg_691|findkg_693
+C0215,2022-12-01,0,2,findkg_695,policy rate expectations,DRIVE,2Y Treasury yield,findkg_694|findkg_695
+C0217,2022-12-06,0,1,findkg_697,long-end interest rate shock,OTHER,Treasury bond prices,findkg_697
+C0216,2022-12-07,1,2,findkg_698,10Y Treasury yield,FALL,long-term interest rates,findkg_696|findkg_698
+C0218,2022-12-07,0,1,findkg_699,long-dated Treasury bonds,SURGE,bond prices,findkg_699
+C0219,2022-12-21,1,4,findkg_701,US Treasury yield curve,CHANGE_SHAPE,10Y-2Y spread,findkg_700|findkg_701|findkg_704|findkg_705
+C0220,2022-12-23,1,3,findkg_706,10Y Treasury yield,RISE,long-dated Treasury bond prices,findkg_702|findkg_703|findkg_706
+C0221,2022-12-23,0,1,findkg_707,long-end Treasury rates,DRIVE,Treasury bonds,findkg_707
+C0222,2023-01-04,1,4,findkg_709,US Treasury yield curve,NARROW,10Y-2Y spread,findkg_708|findkg_709|findkg_710|findkg_711
+C0223,2023-01-06,6,6,findkg_713,long-dated Treasury bond prices,OTHER,10Y Treasury yield,findkg_712|findkg_713|findkg_716|findkg_717|findkg_718|findkg_719
+C0224,2023-01-09,0,2,findkg_715,policy rate expectations,PRESSURE_ON,2Y Treasury yield,findkg_714|findkg_715
+C0227,2023-02-08,0,1,findkg_725,long-end yields,DRIVE,Treasury bonds,findkg_725
+C0225,2023-02-09,3,8,findkg_726,2Y Treasury yield,OTHER,policy rate expectations,findkg_720|findkg_721|findkg_722|findkg_723|findkg_726|findkg_727|findkg_732|findkg_733
+C0228,2023-02-09,0,1,findkg_729,long-end interest rate shock,DRIVE,US Treasury bond selloff,findkg_729
+C0226,2023-02-10,2,3,findkg_730,10Y Treasury yield,OTHER,Treasury bond prices,findkg_724|findkg_728|findkg_730
+C0229,2023-02-10,0,1,findkg_731,long-term interest rates,OTHER,bond market,findkg_731
+C0230,2023-03-01,0,2,findkg_734,10Y-2Y spread,NARROW,US Treasury yield curve,findkg_734|findkg_735
+C0232,2023-03-02,0,1,findkg_738,10Y Treasury yield,RISE,long-term interest rates,findkg_738
+C0233,2023-03-02,0,1,findkg_739,long-dated Treasury bond prices,OTHER,rising long-end Treasury yields,findkg_739
+C0231,2023-03-02,0,2,findkg_736,2Y Treasury yield,RISE,policy rate expectations,findkg_736|findkg_737
+C0234,2023-03-08,1,4,findkg_740,10Y-2Y spread,FALL,US Treasury yield curve,findkg_740|findkg_741|findkg_742|findkg_743
+C0236,2023-03-10,7,10,findkg_747,long-dated Treasury bond prices,SURGE,10Y Treasury yield,findkg_746|findkg_747|findkg_750|findkg_751|findkg_762|findkg_770|findkg_771|findkg_774|findkg_778|findkg_779
+C0237,2023-03-13,5,6,findkg_754,VIX,SURGE,market panic sentiment,findkg_748|findkg_749|findkg_754|findkg_755|findkg_768|findkg_769
+C0238,2023-03-13,4,6,findkg_752,10Y-2Y spread,OTHER,__NUMERIC__,findkg_752|findkg_758|findkg_759|findkg_764|findkg_776|findkg_780
+C0235,2023-03-14,7,12,findkg_760,2Y Treasury yield,FALL,policy rate expectation changes,findkg_744|findkg_745|findkg_756|findkg_757|findkg_760|findkg_761|findkg_766|findkg_767|findkg_772|findkg_773|findkg_782|findkg_783
+C0240,2023-03-14,0,1,findkg_763,drop in long-term Treasury yields,OTHER,Treasury bond prices,findkg_763
+C0241,2023-03-16,0,1,findkg_775,long-dated Treasury bonds,SURGE,long-term yields plunged,findkg_775
+C0239,2023-03-17,4,4,findkg_781,US Treasury yield curve,CHANGE_SHAPE,a 48-basis-point move in the 10Y-2Y spread,findkg_753|findkg_765|findkg_777|findkg_781
+C0242,2023-03-23,0,2,findkg_784,10Y-2Y spread,OTHER,yield curve shape,findkg_784|findkg_785
+C0243,2023-03-23,0,2,findkg_786,2Y Treasury yield,FALL,market expectations for the Federal Reserve policy rate,findkg_786|findkg_787
+C0245,2023-03-30,1,4,findkg_790,2Y Treasury yield,OTHER,__NUMERIC__,findkg_790|findkg_791|findkg_794|findkg_795
+C0244,2023-03-30,1,4,findkg_789,US Treasury yield curve,NARROW,10Y-2Y spread,findkg_788|findkg_789|findkg_792|findkg_793
+C0246,2023-04-05,1,2,findkg_796,10Y Treasury yield,FALL,bond prices,findkg_796|findkg_800
+C0247,2023-04-05,1,2,findkg_797,long-end yields,OTHER,Treasury bond prices,findkg_797|findkg_801
+C0248,2023-04-06,1,4,findkg_802,2Y Treasury yield,FALL,__NUMERIC__,findkg_798|findkg_799|findkg_802|findkg_803
+C0249,2023-04-19,0,2,findkg_805,policy rate expectations,DRIVE,2Y Treasury yield,findkg_804|findkg_805
+C0250,2023-04-26,1,4,findkg_808,2Y Treasury yield,FALL,policy rate expectations,findkg_806|findkg_807|findkg_808|findkg_809
+C0251,2023-04-26,0,2,findkg_810,10Y-2Y spread,OTHER,yield curve shape,findkg_810|findkg_811
+C0252,2023-05-04,0,1,findkg_812,10Y-2Y spread,OTHER,__NUMERIC__,findkg_812
+C0253,2023-05-04,0,1,findkg_813,US Treasury yield curve,OTHER,shape change,findkg_813
+C0255,2023-05-19,4,6,findkg_820,10Y Treasury yield,SURGE,long-dated Treasury bond prices,findkg_816|findkg_817|findkg_820|findkg_821|findkg_826|findkg_827
+C0254,2023-05-23,6,10,findkg_828,2Y Treasury yield,RISE,policy rate expectations,findkg_814|findkg_815|findkg_818|findkg_819|findkg_822|findkg_823|findkg_824|findkg_825|findkg_828|findkg_829
+C0257,2023-05-26,5,7,findkg_833,US Treasury yield curve,NARROW,10Y-2Y spread,findkg_832|findkg_833|findkg_836|findkg_840|findkg_841|findkg_844|findkg_845
+C0258,2023-05-29,0,1,findkg_837,government bond yield curve,NARROW,10Y-2Y term spread narrowing,findkg_837
+C0256,2023-05-30,5,8,findkg_843,policy rate expectations,DRIVE,short-term Treasury yields,findkg_830|findkg_831|findkg_834|findkg_835|findkg_838|findkg_839|findkg_842|findkg_843
+C0260,2023-06-01,0,1,findkg_847,long-end rate decline,OTHER,Treasury bonds,findkg_847
+C0259,2023-06-01,0,1,findkg_846,10Y Treasury yield,FALL,long-term interest rates,findkg_846
+C0261,2023-07-03,2,6,findkg_848,2Y Treasury yield,OTHER,policy rate expectations,findkg_848|findkg_849|findkg_852|findkg_853|findkg_856|findkg_857
+C0262,2023-07-03,0,1,findkg_850,10Y-2Y spread,EASE,__NUMERIC__,findkg_850
+C0263,2023-07-03,0,1,findkg_851,US Treasury yield curve,CHANGE_SHAPE,a 15 basis point decline in the 10Y-2Y spread,findkg_851
+C0264,2023-07-07,2,4,findkg_861,long-dated Treasury bonds,PLUNGE,10Y Treasury yield,findkg_854|findkg_855|findkg_860|findkg_861
+C0265,2023-07-10,4,6,findkg_863,US Treasury yield curve,REFLECT,10Y-2Y spread,findkg_858|findkg_859|findkg_862|findkg_863|findkg_864|findkg_865
+C0266,2023-07-13,2,6,findkg_871,policy rate expectations,OTHER,2Y Treasury yield,findkg_866|findkg_867|findkg_870|findkg_871|findkg_872|findkg_873
+C0268,2023-07-13,0,1,findkg_869,falling long-term Treasury yields,OTHER,long-duration Treasury bond prices,findkg_869
+C0267,2023-07-14,1,3,findkg_875,long-dated Treasury bond prices,FALL,10Y Treasury yield,findkg_868|findkg_874|findkg_875
+C0269,2023-07-20,0,2,findkg_876,2Y Treasury yield,RISE,policy rate expectations,findkg_876|findkg_877
+C0271,2023-08-02,0,1,findkg_879,long-dated Treasury bonds,OTHER,rising long-term Treasury yields,findkg_879
+C0270,2023-08-02,0,1,findkg_878,10Y Treasury yield,OTHER,__NUMERIC__,findkg_878
+C0272,2023-08-03,5,8,findkg_883,US Treasury yield curve,CHANGE_SHAPE,10Y-2Y spread,findkg_880|findkg_881|findkg_882|findkg_883|findkg_884|findkg_885|findkg_886|findkg_887
+C0273,2023-08-14,0,2,findkg_888,2Y Treasury yield,RISE,policy rate expectations,findkg_888|findkg_889
+C0275,2023-08-16,0,1,findkg_891,long-dated Treasury bonds,OTHER,long-term interest rates,findkg_891
+C0274,2023-08-17,1,3,findkg_893,long-dated Treasury bond prices,OTHER,10Y Treasury yield,findkg_890|findkg_892|findkg_893
+C0276,2023-08-28,0,1,findkg_894,10Y-2Y spread,NARROW,yield curve shape,findkg_894
+C0277,2023-08-28,1,2,findkg_895,10Y Treasury yield,FALL,2Y Treasury yield,findkg_895|findkg_896
+C0278,2023-08-29,0,1,findkg_897,long-dated Treasury bonds,SURGE,bond market,findkg_897
+C0279,2023-09-21,0,2,findkg_898,VIX,SURGE,market panic sentiment,findkg_898|findkg_899
+C0280,2023-09-21,0,1,findkg_900,10Y Treasury yield,SURGE,long-term interest rates,findkg_900
+C0281,2023-09-21,0,1,findkg_901,long-dated Treasury bonds,FALL,bond prices,findkg_901
+C0283,2023-09-25,2,2,findkg_903,Treasury bonds,OTHER,long-end yields,findkg_903|findkg_913
+C0284,2023-09-25,4,10,findkg_905,US Treasury yield curve,REFLECT,10Y-2Y spread,findkg_904|findkg_905|findkg_908|findkg_909|findkg_910|findkg_911|findkg_914|findkg_915|findkg_916|findkg_917
+C0282,2023-09-25,2,2,findkg_902,10Y Treasury yield,OTHER,long-end interest-rate shock,findkg_902|findkg_912
+C0285,2023-09-26,0,2,findkg_907,market panic sentiment,DRIVE,VIX,findkg_906|findkg_907
+C0286,2023-10-03,0,2,findkg_919,10Y Treasury yield,DRIVE,Treasury bond prices,findkg_918|findkg_919
+C0287,2023-10-04,0,1,findkg_920,10Y-2Y spread,OTHER,__NUMERIC__,findkg_920
+C0288,2023-10-04,0,1,findkg_921,US Treasury yield curve,CHANGE_SHAPE,10Y-2Y spread movement,findkg_921
+C0289,2023-10-18,1,4,findkg_925,policy rate expectations,DRIVE,2Y Treasury yield,findkg_922|findkg_923|findkg_924|findkg_925
+C0290,2023-10-19,2,5,findkg_928,10Y Treasury yield,SURGE,long-dated Treasury bond prices,findkg_926|findkg_927|findkg_928|findkg_929|findkg_934
+C0291,2023-10-19,6,10,findkg_931,US Treasury yield curve,CHANGE_SHAPE,10Y-2Y spread,findkg_930|findkg_931|findkg_932|findkg_933|findkg_936|findkg_937|findkg_938|findkg_939|findkg_940|findkg_941
+C0292,2023-10-20,0,1,findkg_935,rising long-end Treasury yields,PRESSURE_ON,Treasury bond prices,findkg_935
+C0293,2023-11-02,0,1,findkg_942,10Y-2Y spread,NARROW,five-day prior level,findkg_942
+C0294,2023-11-02,0,1,findkg_943,US yield curve,NARROW,10Y-2Y term spread fell 15 basis points,findkg_943
+C0296,2023-11-03,0,1,findkg_945,long-end interest rate decline,OTHER,Treasury bonds,findkg_945
+C0297,2023-11-06,0,1,findkg_947,long-dated Treasury bond prices,OTHER,long-end yields,findkg_947
+C0298,2023-11-07,0,1,findkg_949,long-term interest rates,DRIVE,the US Treasury bond market,findkg_949
+C0295,2023-11-07,7,7,findkg_948,10Y Treasury yield,FALL,long-dated Treasury bonds,findkg_944|findkg_946|findkg_948|findkg_950|findkg_953|findkg_954|findkg_955
+C0299,2023-11-08,0,1,findkg_951,long-end Treasury yield decline,OTHER,US Treasury bond price rally,findkg_951
+C0300,2023-11-10,2,3,findkg_957,US Treasury yield curve,NARROW,10Y-2Y spread,findkg_952|findkg_956|findkg_957
+C0301,2023-11-16,0,2,findkg_958,2Y Treasury yield,FALL,policy rate expectations,findkg_958|findkg_959
+C0302,2023-11-20,0,1,findkg_960,10Y Treasury yield,FALL,long-term interest rate shock,findkg_960
+C0303,2023-11-20,0,1,findkg_961,long-end yields,SURGE,Treasury bond prices,findkg_961
+C0304,2023-11-29,5,6,findkg_962,2Y Treasury yield,DRIVE,policy rate expectations,findkg_962|findkg_963|findkg_966|findkg_967|findkg_968|findkg_969
+C0305,2023-12-01,0,1,findkg_964,10Y Treasury yield,FALL,__NUMERIC__,findkg_964
+C0306,2023-12-01,0,1,findkg_965,long-dated Treasury bonds,SURGE,long-end yields,findkg_965
+C0307,2023-12-07,0,1,findkg_970,10Y Treasury yield,FALL,__NUMERIC__,findkg_970
+C0308,2023-12-07,0,1,findkg_971,long-dated Treasury bond prices,RISE,fall in the 10-year Treasury yield,findkg_971
+C0311,2023-12-14,0,1,findkg_975,long-end yields,OTHER,long-dated Treasury bond prices,findkg_975
+C0310,2023-12-15,5,7,findkg_976,10Y Treasury yield,FALL,long-dated Treasury bonds,findkg_974|findkg_976|findkg_977|findkg_980|findkg_981|findkg_984|findkg_985
+C0309,2023-12-18,5,8,findkg_983,policy rate expectations,DRIVE,2Y Treasury yield,findkg_972|findkg_973|findkg_978|findkg_979|findkg_982|findkg_983|findkg_986|findkg_987
+C0313,2024-01-12,0,2,findkg_991,policy rate expectations,DRIVE,2Y Treasury yield,findkg_990|findkg_991
+C0312,2024-01-12,4,6,findkg_989,US Treasury yield curve,CHANGE_SHAPE,10Y-2Y spread,findkg_988|findkg_989|findkg_992|findkg_993|findkg_994|findkg_995
+C0314,2024-01-22,3,4,findkg_998,2Y Treasury yield,OTHER,policy rate expectations,findkg_996|findkg_997|findkg_998|findkg_999
+C0315,2024-02-01,0,1,findkg_1000,10Y Treasury yield,FALL,long-end US Treasury bond market,findkg_1000
+C0316,2024-02-01,0,1,findkg_1001,long-dated Treasury bond prices,RISE,declining long-term interest rates,findkg_1001
+C0317,2024-02-01,0,2,findkg_1002,10Y-2Y spread,NARROW,__NUMERIC__,findkg_1002|findkg_1003
+C0318,2024-02-08,0,1,findkg_1004,2Y Treasury yield,OTHER,__NUMERIC__,findkg_1004
+C0319,2024-02-08,0,1,findkg_1005,policy rate expectations,DRIVE,2-year US Treasury yield volatility,findkg_1005
+C0320,2024-02-08,0,1,findkg_1006,10Y Treasury yield,SURGE,long-term interest rates,findkg_1006
+C0321,2024-02-08,0,1,findkg_1007,long-dated Treasury bonds,OTHER,long-end yields,findkg_1007
+C0322,2024-02-13,0,2,findkg_1009,long-end interest rate shock,OTHER,Treasury bonds,findkg_1008|findkg_1009
+C0323,2024-02-13,0,2,findkg_1010,2Y Treasury yield,RISE,policy rate expectations,findkg_1010|findkg_1011
+C0325,2024-03-14,0,1,findkg_1013,long-dated Treasury bond prices,OTHER,rising Treasury yields,findkg_1013
+C0324,2024-03-14,1,2,findkg_1012,10Y Treasury yield,RISE,long-term interest rates,findkg_1012|findkg_1016
+C0326,2024-03-15,3,4,findkg_1014,2Y Treasury yield,OTHER,policy rate expectations,findkg_1014|findkg_1015|findkg_1018|findkg_1019
+C0327,2024-03-15,0,1,findkg_1017,long-end yields,DRIVE,Treasury bond prices,findkg_1017
+C0328,2024-04-10,1,4,findkg_1021,policy rate expectations,DRIVE,2Y Treasury yield,findkg_1020|findkg_1021|findkg_1022|findkg_1023
+C0329,2024-04-11,0,1,findkg_1024,10Y Treasury yield,RISE,__NUMERIC__,findkg_1024
+C0330,2024-04-11,0,1,findkg_1025,long-dated Treasury bond prices,OTHER,long-end yields,findkg_1025
+C0332,2024-04-15,0,1,findkg_1027,long-dated Treasury bonds,FALL,long-end yields,findkg_1027
+C0331,2024-04-16,1,3,findkg_1031,long-end interest rate shock,DRIVE,Treasury bond prices,findkg_1026|findkg_1030|findkg_1031
+C0333,2024-04-16,0,2,findkg_1028,2Y Treasury yield,RISE,policy rate expectations,findkg_1028|findkg_1029
+C0335,2024-05-07,0,1,findkg_1034,10Y Treasury yield,EASE,__NUMERIC__,findkg_1034
+C0334,2024-05-07,0,2,findkg_1033,policy rate expectations,DRIVE,2Y Treasury yield,findkg_1032|findkg_1033
+C0336,2024-05-07,0,1,findkg_1035,bond prices,EASE,fall in 10-year Treasury yield,findkg_1035
+C0338,2024-06-04,0,1,findkg_1037,long-dated Treasury bonds,RISE,declining long-term yields,findkg_1037
+C0340,2024-06-05,1,4,findkg_1040,2Y Treasury yield,FALL,policy rate expectations,findkg_1040|findkg_1041|findkg_1042|findkg_1043
+C0337,2024-06-05,2,3,findkg_1038,10Y Treasury yield,FALL,long-duration US Treasury bond prices,findkg_1036|findkg_1038|findkg_1044
+C0339,2024-06-06,1,2,findkg_1045,long-end yields,OTHER,long-dated Treasury bond prices,findkg_1039|findkg_1045
+C0341,2024-06-14,0,1,findkg_1046,10Y Treasury yield,FALL,long-end interest rate shock,findkg_1046
+C0342,2024-06-14,0,1,findkg_1047,Treasury bonds,OTHER,long-end yields,findkg_1047
+C0343,2024-07-01,0,1,findkg_1048,10Y Treasury yield,OTHER,long-term interest rates,findkg_1048
+C0344,2024-07-01,0,1,findkg_1049,long-end interest rate shock,OTHER,Treasury bond prices,findkg_1049
+C0345,2024-07-08,0,1,findkg_1050,10Y Treasury yield,FALL,__NUMERIC__,findkg_1050
+C0346,2024-07-08,0,1,findkg_1051,long-dated Treasury bonds,OTHER,long-end yields,findkg_1051
+C0347,2024-07-11,0,2,findkg_1052,2Y Treasury yield,FALL,__NUMERIC__,findkg_1052|findkg_1053
+C0348,2024-07-17,0,2,findkg_1054,2Y Treasury yield,FALL,policy rate expectations,findkg_1054|findkg_1055
+C0349,2024-07-19,0,2,findkg_1057,VIX,INTENSIFY,US equity market,findkg_1056|findkg_1057
+C0351,2024-07-24,0,1,findkg_1059,US Treasury yield curve,OTHER,a 17 basis point shift in 10Y-2Y spread,findkg_1059
+C0350,2024-07-24,0,1,findkg_1058,10Y-2Y spread,OTHER,__NUMERIC__,findkg_1058
+C0352,2024-08-01,5,6,findkg_1061,long-dated Treasury bond prices,RISE,10Y Treasury yield,findkg_1060|findkg_1061|findkg_1068|findkg_1072|findkg_1080|findkg_1081
+C0355,2024-08-02,0,1,findkg_1069,decline in long-end interest rates,DRIVE,increase in bond prices,findkg_1069
+C0356,2024-08-05,0,1,findkg_1073,long-dated Treasury bonds,SURGE,bond prices,findkg_1073
+C0353,2024-08-07,6,10,findkg_1082,2Y Treasury yield,FALL,policy rate expectations,findkg_1062|findkg_1063|findkg_1066|findkg_1067|findkg_1070|findkg_1071|findkg_1076|findkg_1077|findkg_1082|findkg_1083
+C0354,2024-08-07,5,8,findkg_1084,VIX,SURGE,market panic sentiment,findkg_1064|findkg_1065|findkg_1074|findkg_1075|findkg_1078|findkg_1079|findkg_1084|findkg_1085
+C0357,2024-08-07,0,1,findkg_1086,10Y-2Y spread,WIDEN,__NUMERIC__,findkg_1086
+C0358,2024-08-07,0,1,findkg_1087,US Treasury yield curve,WIDEN,10Y-2Y spread changed 16 basis points,findkg_1087
+C0359,2024-08-27,0,1,findkg_1088,10Y-2Y spread,OTHER,__NUMERIC__,findkg_1088
+C0360,2024-08-27,0,1,findkg_1089,US Treasury yield curve,CHANGE_SHAPE,10Y-2Y spread movement,findkg_1089
+C0361,2024-09-03,3,4,findkg_1090,VIX,SURGE,market panic sentiment,findkg_1090|findkg_1091|findkg_1094|findkg_1095
+C0362,2024-09-06,4,6,findkg_1092,2Y Treasury yield,REFLECT,policy rate expectations,findkg_1092|findkg_1093|findkg_1096|findkg_1097|findkg_1100|findkg_1101
+C0364,2024-09-09,0,1,findkg_1099,fall in 10-year US Treasury yields,OTHER,Treasury bond prices,findkg_1099
+C0363,2024-09-09,0,1,findkg_1098,10Y Treasury yield,FALL,long-term interest rates,findkg_1098
+C0365,2024-09-24,1,4,findkg_1102,10Y-2Y spread,OTHER,US Treasury yield curve,findkg_1102|findkg_1103|findkg_1104|findkg_1105
+C0366,2024-10-03,0,1,findkg_1106,VIX,SURGE,33.3% five-day gain,findkg_1106
+C0367,2024-10-03,0,1,findkg_1107,market panic sentiment,OTHER,US equities,findkg_1107
+C0368,2024-10-04,0,2,findkg_1108,10Y-2Y spread,NARROW,US Treasury yield curve,findkg_1108|findkg_1109
+C0370,2024-10-07,6,8,findkg_1116,2Y Treasury yield,OTHER,policy rate expectations,findkg_1112|findkg_1113|findkg_1116|findkg_1117|findkg_1122|findkg_1123|findkg_1126|findkg_1127
+C0371,2024-10-07,0,2,findkg_1114,VIX,SURGE,market panic sentiment,findkg_1114|findkg_1115
+C0369,2024-10-08,6,6,findkg_1120,10Y Treasury yield,RISE,long-dated Treasury bond prices,findkg_1110|findkg_1111|findkg_1118|findkg_1119|findkg_1120|findkg_1124
+C0372,2024-10-08,2,2,findkg_1121,long-end yields,DRIVE,Treasury bonds,findkg_1121|findkg_1125
+C0373,2024-10-23,0,1,findkg_1128,10Y Treasury yield,OTHER,long-dated Treasury bond prices,findkg_1128
+C0374,2024-10-23,0,1,findkg_1129,long-end interest rate shock,DRIVE,Treasury bonds,findkg_1129
+C0377,2024-11-29,0,2,findkg_1132,2Y Treasury yield,FALL,policy rate expectations,findkg_1132|findkg_1133
+C0376,2024-11-29,0,1,findkg_1131,Treasury bonds,SURGE,long-dated Treasury bond prices,findkg_1131
+C0375,2024-11-29,0,1,findkg_1130,10Y Treasury yield,FALL,long-end interest rate expectations,findkg_1130
+C0378,2024-12-13,0,1,findkg_1134,10Y Treasury yield,RISE,__NUMERIC__,findkg_1134
+C0379,2024-12-13,0,1,findkg_1135,long-dated Treasury bonds,OTHER,bond prices,findkg_1135
+C0382,2024-12-18,0,1,findkg_1139,long-dated Treasury bond prices,OTHER,long-end yields,findkg_1139
+C0381,2024-12-19,1,2,findkg_1142,10Y Treasury yield,OTHER,long-term interest rates,findkg_1138|findkg_1142
+C0383,2024-12-19,0,1,findkg_1143,long-end interest rate shock,OTHER,bond prices,findkg_1143
+C0380,2024-12-20,2,6,findkg_1144,VIX,SURGE,market panic sentiment,findkg_1136|findkg_1137|findkg_1140|findkg_1141|findkg_1144|findkg_1145
+C0384,2024-12-23,0,2,findkg_1147,long-dated Treasury bond prices,OTHER,10Y Treasury yield,findkg_1146|findkg_1147
+C0385,2024-12-24,0,2,findkg_1148,10Y-2Y spread,WIDEN,US Treasury yield curve,findkg_1148|findkg_1149
+C0386,2025-01-21,0,2,findkg_1151,long-dated Treasury bonds,SURGE,10Y Treasury yield,findkg_1150|findkg_1151
+C0387,2025-02-07,0,2,findkg_1153,US Treasury yield curve,NARROW,10Y-2Y spread,findkg_1152|findkg_1153
+C0390,2025-02-25,3,8,findkg_1156,2Y Treasury yield,FALL,Federal Reserve rate-cut expectations,findkg_1156|findkg_1157|findkg_1160|findkg_1161|findkg_1164|findkg_1165|findkg_1168|findkg_1169
+C0389,2025-02-25,1,2,findkg_1155,long-dated Treasury bonds,RISE,long-end yields,findkg_1155|findkg_1159
+C0388,2025-02-25,2,3,findkg_1154,10Y Treasury yield,FALL,__NUMERIC__,findkg_1154|findkg_1158|findkg_1162
+C0391,2025-02-27,0,1,findkg_1163,decline in long-term Treasury yields,DRIVE,Treasury bond prices,findkg_1163
+C0392,2025-02-27,0,2,findkg_1166,VIX,SURGE,market panic sentiment,findkg_1166|findkg_1167
+C0393,2025-03-03,0,1,findkg_1170,10Y Treasury yield,FALL,long-end bond price rally,findkg_1170
+C0394,2025-03-03,0,1,findkg_1171,long-term interest rates,FALL,Treasury bond prices,findkg_1171
+C0395,2025-04-03,1,2,findkg_1172,10Y Treasury yield,FALL,__NUMERIC__,findkg_1172|findkg_1180
+C0396,2025-04-03,0,1,findkg_1173,long-dated Treasury bonds,OTHER,long-end bond market volatility,findkg_1173
+C0397,2025-04-03,1,4,findkg_1175,policy rate expectations,PRESSURE_ON,2Y Treasury yield,findkg_1174|findkg_1175|findkg_1182|findkg_1183
+C0398,2025-04-03,7,12,findkg_1177,market panic sentiment,DRIVE,VIX,findkg_1176|findkg_1177|findkg_1178|findkg_1179|findkg_1184|findkg_1185|findkg_1186|findkg_1187|findkg_1190|findkg_1191|findkg_1192|findkg_1193
+C0399,2025-04-04,0,1,findkg_1181,long-dated Treasury bond prices,RISE,long-end yields,findkg_1181
+C0400,2025-04-08,3,6,findkg_1188,10Y-2Y spread,OTHER,US Treasury yield curve,findkg_1188|findkg_1189|findkg_1196|findkg_1197|findkg_1198|findkg_1199
+C0402,2025-04-10,0,1,findkg_1195,long-dated Treasury bond prices,FALL,10-year Treasury yield shock,findkg_1195
+C0401,2025-04-14,4,5,findkg_1203,long-end interest rate shock,PRESSURE_ON,Treasury bond prices,findkg_1194|findkg_1200|findkg_1201|findkg_1202|findkg_1203
+C0403,2025-04-29,1,2,findkg_1204,10Y Treasury yield,FALL,long-end interest rate shock,findkg_1204|findkg_1206
+C0404,2025-04-30,1,2,findkg_1207,long-dated Treasury bonds,OTHER,declining long-term yields,findkg_1205|findkg_1207
+C0405,2025-05-14,1,4,findkg_1212,2Y Treasury yield,OTHER,policy rate expectations,findkg_1208|findkg_1209|findkg_1212|findkg_1213
+C0406,2025-05-14,0,1,findkg_1210,10Y Treasury yield,SURGE,long-dated Treasury bond prices,findkg_1210
+C0407,2025-05-14,0,1,findkg_1211,long-end interest rate shock,DRIVE,long-duration bonds,findkg_1211
+C0408,2025-06-26,0,2,findkg_1215,policy rate expectations,DRIVE,2Y Treasury yield,findkg_1214|findkg_1215
+C0409,2025-08-01,0,2,findkg_1216,VIX,SURGE,market panic sentiment,findkg_1216|findkg_1217
+C0410,2025-08-04,0,1,findkg_1218,10Y Treasury yield,DRIVE,long-term interest rates,findkg_1218
+C0411,2025-08-04,0,1,findkg_1219,bond prices,SURGE,10-year US Treasury yield decline,findkg_1219
+C0412,2025-08-04,3,6,findkg_1221,2Y Treasury yield,FALL,Federal Reserve rate-cut expectations,findkg_1220|findkg_1221|findkg_1222|findkg_1223|findkg_1224|findkg_1225
+C0413,2025-09-09,0,1,findkg_1226,10Y Treasury yield,FALL,__NUMERIC__,findkg_1226
+C0414,2025-09-09,0,1,findkg_1227,long-dated Treasury bonds,SURGE,long-end yields fell,findkg_1227
+C0415,2025-10-10,0,2,findkg_1228,VIX,SURGE,market panic sentiment,findkg_1228|findkg_1229
+C0416,2025-11-18,2,6,findkg_1230,VIX,SURGE,market panic sentiment,findkg_1230|findkg_1231|findkg_1232|findkg_1233|findkg_1234|findkg_1235

@@ -1,0 +1,14 @@
+{
+  "version": "rule_v2_fixed",
+  "owner": "risk_modeling",
+  "method": "fixed",
+  "label_shift_days": 0,
+  "trade": {
+    "fixed_dd": -0.08,
+    "fixed_vol": 0.50
+  },
+  "inquiry": {
+    "fixed_dd": -0.05,
+    "fixed_vol": 0.40
+  }
+}

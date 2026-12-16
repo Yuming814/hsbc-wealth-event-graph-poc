@@ -1,0 +1,97 @@
+﻿raw_entity,canonical_entity,canonical_type,note
+VIX,VIX,index,
+VIX volatility index,VIX,index,别名合并
+VIX spike,VIX,index,修饰词剥离
+VIX surge,VIX,index,修饰词剥离
+2-year U.S. Treasury yield,2Y Treasury yield,index,U.S.归一
+2-year US Treasury yield,2Y Treasury yield,index,
+US 2-year Treasury yield,2Y Treasury yield,index,
+2-year Treasury yield,2Y Treasury yield,index,
+2-year US Treasury yield decline,2Y Treasury yield,index,修饰词剥离
+2-year U.S. Treasury yield decline,2Y Treasury yield,index,修饰词剥离
+10-year U.S. Treasury yield,10Y Treasury yield,index,
+10-year US Treasury yield,10Y Treasury yield,index,
+US 10-year Treasury yield,10Y Treasury yield,index,
+rising 10-year Treasury yield,10Y Treasury yield,index,修饰词剥离
+rising 10-year U.S. Treasury yields,10Y Treasury yield,index,修饰词剥离
+declining 10-year Treasury yield,10Y Treasury yield,index,修饰词剥离
+S&P 500,S&P 500,index,
+US Treasury yield curve,US Treasury yield curve,index,
+yield curve,US Treasury yield curve,index,别名合并
+short-term Treasury yields,short-term Treasury yields,index,
+10Y-2Y Treasury yield spread,10Y-2Y spread,index,类型修正
+10Y-2Y term spread,10Y-2Y spread,index,
+10Y-2Y Treasury term spread,10Y-2Y spread,index,
+10Y-2Y yield spread,10Y-2Y spread,index,别名合并
+10Y-2Y term spread movement,10Y-2Y spread,index,别名合并
+10Y-2Y term spread decline,10Y-2Y spread,index,修饰词剥离
+policy rate expectations,policy rate expectations,market_concept,
+Policy rate expectations,policy rate expectations,market_concept,大小写变体
+Federal Reserve policy rate expectations,policy rate expectations,market_concept,别名合并
+shifting policy rate expectations,policy rate expectations,market_concept,修饰词剥离
+changing policy rate expectations,policy rate expectations,market_concept,修饰词剥离
+market panic sentiment,market panic sentiment,market_concept,
+market panic,market panic sentiment,market_concept,别名合并
+Market panic,market panic sentiment,market_concept,大小写变体
+risk-off sentiment,risk-off sentiment,market_concept,
+yield curve shape,yield curve shape,market_concept,
+US Treasury yield curve shape,yield curve shape,market_concept,别名合并
+long-term interest rates,long-term interest rates,market_concept,
+long-end interest rates,long-term interest rates,market_concept,别名合并
+Long-end interest rates,long-term interest rates,market_concept,大小写变体
+long-end interest rate shock,long-end interest rate shock,market_concept,
+long-end rate shock,long-end interest rate shock,market_concept,别名合并
+long-end yields,long-end yields,market_concept,
+falling long-end yields,long-end yields,market_concept,修饰词剥离
+rising long-end yields,long-end yields,market_concept,修饰词剥离
+long-end Treasury yields,long-end yields,market_concept,别名合并
+long-end US Treasury yields,long-end yields,market_concept,别名合并
+falling long-end Treasury yields,long-end yields,market_concept,修饰词剥离
+U.S. Treasury bonds,Treasury bonds,financial_entity,U.S.归一
+US Treasury bonds,Treasury bonds,financial_entity,
+US government bonds,Treasury bonds,financial_entity,别名合并
+long-dated U.S. Treasury bonds,long-dated Treasury bonds,financial_entity,
+long-dated US Treasury bonds,long-dated Treasury bonds,financial_entity,
+long-end U.S. Treasury bonds,long-dated Treasury bonds,financial_entity,别名合并
+long-end US Treasury bonds,long-dated Treasury bonds,financial_entity,别名合并
+long-end Treasury bonds,long-dated Treasury bonds,financial_entity,别名合并
+long-term U.S. Treasury bonds,long-dated Treasury bonds,financial_entity,别名合并
+long-term US Treasury bonds,long-dated Treasury bonds,financial_entity,别名合并
+long-duration U.S. Treasury bonds,long-dated Treasury bonds,financial_entity,别名合并
+long-duration US Treasury bonds,long-dated Treasury bonds,financial_entity,别名合并
+long-duration Treasury bonds,long-dated Treasury bonds,financial_entity,别名合并
+long-dated Treasury bonds,long-dated Treasury bonds,financial_entity,
+long-end US Treasuries,long-dated Treasury bonds,financial_entity,别名合并
+long-dated US Treasuries,long-dated Treasury bonds,financial_entity,别名合并
+long-term Treasury bonds,long-dated Treasury bonds,financial_entity,别名合并
+Long-term US Treasury bonds,long-dated Treasury bonds,financial_entity,大小写变体
+Long-end US Treasury bonds,long-dated Treasury bonds,financial_entity,大小写变体
+U.S. Treasury bond prices,Treasury bond prices,financial_entity,U.S.归一
+US Treasury bond prices,Treasury bond prices,financial_entity,
+Treasury bond prices,Treasury bond prices,financial_entity,
+long-term Treasury bond prices,long-dated Treasury bond prices,financial_entity,别名合并
+long-term US Treasury bond prices,long-dated Treasury bond prices,financial_entity,别名合并
+long-end Treasury bond prices,long-dated Treasury bond prices,financial_entity,别名合并
+long-end U.S. Treasury bond prices,long-dated Treasury bond prices,financial_entity,别名合并
+long-end US Treasury bond prices,long-dated Treasury bond prices,financial_entity,别名合并
+long-dated US Treasury bond prices,long-dated Treasury bond prices,financial_entity,别名合并
+long-end bond prices,long-dated Treasury bond prices,financial_entity,别名合并
+long-duration bond prices,long-dated Treasury bond prices,financial_entity,别名合并
+long-dated Treasury bond prices,long-dated Treasury bond prices,financial_entity,
+US long-term Treasury bond prices,long-dated Treasury bond prices,financial_entity,别名合并
+Long-term Treasury bond prices,long-dated Treasury bond prices,financial_entity,大小写变体
+Federal Reserve,Federal Reserve,institution,
+10-year Treasury yield,10Y Treasury yield,index,别名合并
+rising 10-year Treasury yields,10Y Treasury yield,index,修饰词剥离
+10-year Treasury yield decline,10Y Treasury yield,index,修饰词剥离
+falling 10-year Treasury yields,10Y Treasury yield,index,修饰词剥离
+falling long-term yields,long-end yields,market_concept,修饰词剥离
+rising long-term yields,long-end yields,market_concept,修饰词剥离
+rising long-end interest rates,long-term interest rates,market_concept,别名合并
+rising long-term interest rates,long-term interest rates,market_concept,修饰词剥离
+changing Federal Reserve policy rate expectations,policy rate expectations,market_concept,修饰词剥离
+shifting Federal Reserve policy rate expectations,policy rate expectations,market_concept,修饰词剥离
+US policy rate expectations,policy rate expectations,market_concept,别名合并
+long-term bond prices,bond prices,financial_entity,别名合并
+bond price shock,bond prices,financial_entity,别名合并
+bond market volatility,bond prices,financial_entity,别名合并
